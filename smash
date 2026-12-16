@@ -3,7 +3,7 @@
 SMASH - Simple Modern Advanced SHell
 JavaScript-style shell scripting that transpiles to bash
 
-Author: Activelore, Claude AI and contributors
+Author: Flaneurette, Claude AI and contributors
 License: MIT
 """
 
@@ -1999,7 +1999,7 @@ def show_help():
     |     | | \  / | |     | |     | |     |    
     |_____  |  \/  | |_____| |_____  |_____|    
           | |      | |     |       | |     |    
-    |_____| |      | |     | |_____| |     |_____.activelore'26
+    |_____| |      | |     | |_____| |     |_____.flaneurette'26
     """)
     
     print("""
@@ -2027,8 +2027,8 @@ def show_help():
      - No dependencies except Python 3 and bash
      - For JSON support: sudo apt-get install jq
     
-    Learn more: https://github.com/activelore/smash
-    Report bugs: https://github.com/activelore/smash/issues
+    Learn more: https://github.com/flaneurette/smash
+    Report bugs: https://github.com/flaneurette/smash/issues
     """.format(VERSION=VERSION))
 
 def show_version():

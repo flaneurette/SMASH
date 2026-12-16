@@ -7,7 +7,7 @@ Smash is a modern JavaScript-style shell scripting language that transpiles dire
     |     | | \  / | |     | |     | |     |    
     |_____  |  \/  | |_____| |_____  |_____|    
           | |      | |     |       | |     |    
-    |_____| |      | |     | |_____| |     |_____.activelore'26
+    |_____| |      | |     | |_____| |     |_____.flaneurette'26
 
     Usage:
         ./<script.smash>                        Run a Smash script
@@ -74,7 +74,7 @@ Install:
 
 ```
 1. Download the .deb file
-wget https://github.com/activelore/SMASH/raw/refs/heads/main/builds/smash_1.3-0_all.deb
+wget https://github.com/flaneurette/SMASH/raw/refs/heads/main/builds/smash_1.3-0_all.deb
 
 2. Install the package
 sudo dpkg -i smash_1.3-0_all.deb
@@ -1059,7 +1059,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Links
 
-- GitHub: https://github.com/activelore/smash
-- Issues: https://github.com/activelore/smash/issues
-- Discussions: https://github.com/activelore/smash/discussions
+- GitHub: https://github.com/flaneurette/smash
+- Issues: https://github.com/flaneurette/smash/issues
+- Discussions: https://github.com/flaneurette/smash/discussions
 
